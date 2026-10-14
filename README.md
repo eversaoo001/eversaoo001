@@ -40,7 +40,7 @@
 
 
 
-🚀 Em busca de aprimorar minhas habilidades em programação e contribuir com projetos Open Source.
+🚀 Em busca de aprimorar minhas habilidades em programação,contribuir com projetos Open Source e Trabalhar na área de Tecnologia. 
 
 
 ## Conecte-se comigo
@@ -66,9 +66,13 @@
 
 - .NET
 
+- Banco de Dados MySQL
+
 
 ## Objetivos
 
 - Aprender boas práticas de desenvolvimento.
 
 - Contribuir para projetos Open Source.
+
+- Trabalhar na área de preferência: Remoto e Presencial
