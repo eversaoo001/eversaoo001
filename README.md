@@ -1,78 +1,37 @@
-# Hi 👋, Im Everson Goncalves Dos Santos
+# Olá, eu sou o Everson Goncalves Dos Santos 👋
 
-🚀 **Full Stack Developer**
+🚀 **Estudante de Desenvolvimento de Sistemas | Em busca de Estágio em Desenvolvimento (Back-end / Full Stack)**
 
+Estudante do curso técnico em Desenvolvimento de Sistemas no SENAC e participante de bootcamp full-stack (.NET, React e deploy em nuvem). Tenho foco em construir APIs REST, trabalhar com bancos de dados relacionais e aplicar boas práticas de versionamento com Git e GitHub no dia a dia.
 
-## Back-end
+---
 
-![Java Script](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+## 🛠️ Tecnologias e Ferramentas
 
+* **Back-end:** C#, .NET, ASP.NET Core (Minimal APIs / Web API), Entity Framework Core, Python
+* **Front-end:** React, JavaScript, HTML5, CSS3
+* **Bancos de Dados:** MySQL, SQL Server, PostgreSQL
+* **Ambiente, Containers e Versionamento:** Git, GitHub, Linux (Ubuntu), Docker, Swagger, Postman, VS Code
 
+---
 
-![Java Script](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
+## 📂 Projetos em Destaque
 
+* **[minimal-api](https://github.com/eversaoo001/minimal-api)** — API REST em C# / .NET com autenticação JWT Bearer, controle de acesso por perfis (`Adm` e `Editor`), Entity Framework Core com MySQL e documentação Swagger.
+* **[trilha-net-api-desafio](https://github.com/eversaoo001/trilha-net-api-desafio)** — Web API em C# / .NET para gerenciamento de tarefas integrada a banco relacional.
+* **[trilha-net-banco-de-dados-desafio](https://github.com/eversaoo001/trilha-net-banco-de-dados-desafio)** — Modelagem e consultas SQL aplicadas a cenários reais.
 
+---
 
-![Java Scrip](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+## 🎯 O que busco em um Estágio
 
+* Aprender com times experientes em código limpo, revisão de código, testes e arquitetura de aplicações.
+* Contribuir na manutenção e evolução de APIs, interfaces web e consultas/modelagem de banco de dados.
+* Atuar em modelos **híbrido, presencial ou remoto**, com rápida adaptação e vontade de evoluir continuamente.
 
+---
 
-## Front-end
+## 📫 Contato e Links
 
-
-
-![Java Script](https://img.shields.io/badge/react%20os-0088CC?style=for-the-badge&logo=reactos&logoColor=white)
-
-![Java Scrip](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-
-
-
-
-## Sobre mim
-
-
-
-🎓 Estudante de Tecnologia
-
-
-
-📚 Atualmente estudando desenvolvimento de software, Git e GitHub.
-
-
-
-🚀 Em busca de aprimorar minhas habilidades em programação,contribuir com projetos Open Source e Trabalhar na área de Tecnologia. 
-
-
-## Conecte-se comigo
-
-
-
-- GitHub: [Everson Goncalves Dos Santos](https://github.com/eversaoo001)
-
-
-- LinkedIn: www.linkedin.com/in/everson-goncalves-dos-santos-43a093184
-
-
-
-## Habilidades
-
-- Git e GitHub
-
-- Lógica de Programação
-
-- Python
-
-- C#
-
-- .NET
-
-- Banco de Dados MySQL
-
-
-## Objetivos
-
-- Aprender boas práticas de desenvolvimento.
-
-- Contribuir para projetos Open Source.
-
-- Trabalhar na área de preferência: Remoto e Presencial
+* **GitHub:** [github.com/eversaoo001](https://github.com/eversaoo001)
+* **LinkedIn:** [linkedin.com/in/everson-goncalves-dos-santos-43a093184](https://www.linkedin.com/in/everson-goncalves-dos-santos-43a093184)
