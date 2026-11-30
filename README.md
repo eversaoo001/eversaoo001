@@ -1,4 +1,4 @@
-# Olá, eu sou o Everson Goncalves Dos Santos 👋
+# Olá, sou Everson Goncalves Dos Santos 👋
 
 🚀 **Estudante de Desenvolvimento de Sistemas | Em busca de Estágio em Desenvolvimento (Back-end / Full Stack)**
 
